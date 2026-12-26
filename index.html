@@ -53,7 +53,7 @@ fieldset{border:0;margin:0;padding:0;min-width:0}legend{font-weight:700;padding:
 <script>
 (function () {
   var KIRIM = 'https://script.google.com/macros/s/AKfycbwFq0p1rMFub6JwlGGYOAmg0ZCPvqoO_KYJA56B02Fm-16ZShkPPuwftD1Mp_FoHLYcKA/exec';
-  var APL = [['SATU', '/satu/ikon.svg'], ['TUNTAS', '/tuntas/ikon.svg'], ['SIAP BK', '/siapbk/ikon.svg'], ['HADIR', '/hadir/utama/ikon.svg'], ['SIPUJI', '']];
+  var APL = [['SATU', '/satu/ikon.svg'], ['TUNTAS', '/tuntas/ikon.svg'], ['SIAP BK', '/siapbk/ikon.svg'], ['HADIR', '/hadir/utama/ikon.svg'], ['SIPUJI', '/sipuji/ikon.svg']];
   var $ = function (i) { return document.getElementById(i); }, jenis = location.hash === '#lapor' ? 'perbaikan' : 'pesanan', id = '';
   function el(t, a, isi) { var e = document.createElement(t); for (var k in a) e.setAttribute(k, a[k]); (isi || []).forEach(function (x) { e.append(x); }); return e; }
   function pilih() { return [].map.call(document.querySelectorAll('#pl :checked'), function (x) { return x.value; }); }
